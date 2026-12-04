@@ -2,7 +2,7 @@
 
 [简体中文](README_zh.md) / [English](README.md)
 
-Arch Linux dotfiles backup. Last updated: 2026-09-27.
+Arch Linux dotfiles backup. Last updated: 2026-12-5.
 
 ## Structure
 
