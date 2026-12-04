@@ -1,6 +1,6 @@
 # dotfile-arch-linux
 
-[English](README.md)
+[简体中文](README_zh.md) / [English](README.md)
 
 Arch Linux dotfiles 备份。最近更新：2026-09-27。
 
@@ -17,6 +17,8 @@ bin/            # 个人脚本 (~/bin/)
   fetch_anime.sh
   ff
   fuzzel-hitokoto.sh
+
+local/          # 自定义配色、Fcitx5 主题、Rime 覆盖配置 (~/.local/share/ 下的选定文件)
 
 config/         # 配置目录 (~/.config/<name>)
   niri/         # Wayland 合成器 (Niri)
@@ -45,6 +47,24 @@ config/         # 配置目录 (~/.config/<name>)
   mimeapps.list # MIME 类型关联 (Zen/Dolphin 为默认应用)
   ...
 ```
+
+## 自动备份
+
+依赖 Bash 和 Python 3.11 或更新版本。在仓库内运行以下命令。
+
+```bash
+./run_backup.sh --dry-run           # 按应用分类列出每个选中文件，不写入
+./run_backup.sh                     # 更新当前仓库中的备份
+./run_backup.sh /path/to/dotfiles   # 指定空目录生成独立快照
+```
+
+备份范围以 `run_backup.sh` 中带注释的分类数组为准：Shell/Git、KDE 桌面、KDE 应用、Niri/Noctalia、GTK/Qt/字体、终端/编辑器、Yazi、Fcitx5/Rime、工具/媒体、个人脚本/服务。新增 dotfile 时添加到对应数组，使用相对 HOME 的路径；不会扫描整份 `.config`、`bin` 或应用程序数据目录。`.config/` 映射到 `config/`，`.local/` 映射到 `local/`，顶层 dotfile 放到 `home/`。
+
+备份排除浏览器档案、QQ/微信数据和启动器、聊天记录、历史、缓存、会话、cookie、学习词库、备份副本和下载的插件源码。保留 Neovim 的 `lazy-lock.json` 和 Yazi 主题许可证。Fcitx5 备份包含 KDE 和 Niri 的独立配置、KDE 自启动项与会话启动脚本。Noctalia 保留主设置、插件清单及设置、主题模板，以及当前的 Qt6ct 和 Fcitx5 Matugen 配色。其他配色由 Noctalia 重新生成，插件需单独安装。
+
+复制时会过滤 KDE 最近文件/历史/硬件平铺信息，清空 JSON 中识别到的凭据和 Noctalia 天气位置；其他文本检测到疑似凭据时跳过整文件。过滤仅覆盖已知格式，不保证识别所有内嵌隐私。Git 用户名/邮箱、普通本地路径、壁纸目录仍保留，公开提交前需要审阅差异。源或目标中的符号链接均不会被跟随。
+
+备份只做覆盖更新，不删除旧文件，不提交或推送。新的排除规则也不会自动移除已经跟踪的文件。当前遗留隐私和冗余项见 [备份审计](docs/backup-audit.md)。
 
 ## 关键配置
 

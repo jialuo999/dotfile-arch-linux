@@ -1,0 +1,69 @@
+{
+    "github.copilot.nextEditSuggestions.enabled": true,
+    "qt-core.additionalQtPaths": [
+        {
+            "name": "Qt-5.15.18-linux-g++_from_PATH",
+            "path": "/usr/bin/qmake"
+        }
+    ],
+    "security.workspace.trust.untrustedFiles": "open",
+    "editor.mouseWheelZoom": true,
+    "editor.fontSize": 15,
+    "qt-qml.doNotAskForQmllsDownload": true,
+    "git.autofetch": true,
+    "workbench.colorTheme": "Catppuccin Mocha",
+    "workbench.colorCustomizations": {
+        "textMateRules":"${theme:Catppuccin Mocha}"
+    },
+    "window.newWindowProfile": "默认",
+    "editor.minimap.enabled": false,
+
+    //光标动画
+        "editor.cursorBlinking": "smooth",
+        "editor.cursorSmoothCaretAnimation": "on",
+        //"editor.cursorSmoothCaretAnimationDuration": 400,
+        "editor.cursorStyle": "line",
+        "editor.cursorWidth": 3,
+        "chat.viewSessions.orientation": "stacked",
+        "editor.fontFamily": "'JetBrainsMono Nerd Font', monospace",
+        "workbench.iconTheme": "material-icon-theme",
+        "git.confirmSync": false,
+        "chat.mcp.gallery.enabled": true,
+        "workbench.editorAssociations": {
+            "*.copilotmd": "vscode.markdown.preview.editor",
+            "{git,gitlens,chat-editing-snapshot-text-model,copilot,git-graph,git-graph-3}:/**/*.qrc": "default",
+            "*.qrc": "qt-core.qrcEditor"
+        },
+        "explorer.confirmDelete": false,
+        "verilog.linting.iverilog.runAtFileLocation": true,
+        "github.copilot.enable": {
+            "*": true,
+            "plaintext": false,
+            "markdown": false,
+            "scminput": false,
+            "verilog": false
+        },
+        "files.associations": {
+            "*.v": "verilog"
+        },
+        "[verilog]": {},
+        "verilog.linting.linter": "iverilog",
+        "window.menuBarVisibility": "compact",
+        "editor.allowVariableFonts": false,
+        "accessibility.dimUnfocused.opacity": 1,
+        "indentRainbow.colors": [
+
+
+
+            "rgba(255,255,64,0.1)",
+            "rgba(127,255,127,0.1)",
+            "rgba(255,127,255,0.1)",
+            "rgba(79,236,236,0.1)"
+        ],
+        "terminal.integrated.commandsToSkipShell": [
+            "matlab.interrupt"
+        ],
+        "workbench.preferredDarkColorTheme": "NoctaliaTheme",
+        "terminal.integrated.enableImages": true,
+        "MATLAB.showFeatureNotAvailableError": false
+}

@@ -1,7 +1,7 @@
 //显示器规则
 output "eDP-1"{
     mode "2560x1600@240.000"
-    scale 1.45
+    scale 1.5
     position x=0 y=0
     focus-at-startup
 }

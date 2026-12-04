@@ -7,14 +7,54 @@ node_modules/
 # Yazi - large flavor assets
 config/yazi/flavors/**/preview.png
 config/yazi/flavors/**/README.md
-config/yazi/flavors/**/LICENSE*
 
 # Large svg themes
 config/Kvantum/**/*.svg
 
 # Cache / lock files
-config/nvim/lazy-lock.json
 .cache/
 
 # GPU screen recorder token
 config/gpu-screen-recorder/restore_token
+
+# Secrets - never sync
+config/secrets/
+
+# Full application profiles / account data are not dotfiles
+config/QQ/
+config/qq/
+config/mozilla/
+config/chromium/
+config/google-chrome/
+config/Code/User/globalStorage/
+config/Code/User/workspaceStorage/
+config/Code/User/History/
+config/dconf/
+config/pulse/
+config/fcitx/dbus/
+
+# Runtime metadata and old copies (rules do not untrack existing files)
+*.bak
+*.bak-*
+*.bak.*
+*.backup
+*.swp
+*.swo
+*~
+home/.sys1og.conf
+home/.zshrc.pre-oh-my-zsh
+config/katemetainfos
+config/kwritemetainfos
+config/kwinoutputconfig.json
+config/ksmserverrc
+config/systemd/user/*.wants/
+config/systemd/user/pipewire-session-manager.service
+config/systemd/user/plasma-polkit-agent.service
+config/fcitx5/conf/cached_layouts
+config/gtk-3.0/bookmarks
+config/gtk-4.0/bookmarks
+local/share/fcitx5/rime/build/
+local/share/fcitx5/rime/sync/
+local/share/fcitx5/rime/*.userdb/
+local/share/fcitx5/rime/installation.yaml
+local/share/fcitx5/rime/user.yaml

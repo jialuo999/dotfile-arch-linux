@@ -1,0 +1,14 @@
+patch:
+  # 中英切换：Control+space（fcitx5 那边已把这个键清空）
+  "key_binder/bindings/+":
+    - { when: always, accept: Control+space, toggle: ascii_mode }
+  # 左 Shift 不再切中英。整块写全：补丁一旦落在 switch_key 的某个叶子上，
+  # 会把同一块里其他键一起顶掉，回落成 librime 内置默认。
+  ascii_composer:
+    good_old_caps_lock: true
+    switch_key:
+      Caps_Lock: clear
+      Shift_L: noop
+      Shift_R: noop
+      Control_L: noop
+      Control_R: noop

@@ -1,0 +1,8 @@
+[Proxy Settings]
+NoProxyFor=localhost,127.0.0.1,192.168.0.0/16,10.0.0.0/8,172.16.0.0/12,::1
+Proxy Config Script=
+ProxyType=1
+ftpProxy=http://127.0.0.1 2080
+httpProxy=http://127.0.0.1:7890
+httpsProxy=http://127.0.0.1:7890
+socksProxy=socks://127.0.0.1:7890

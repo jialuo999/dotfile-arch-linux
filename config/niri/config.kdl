@@ -1,5 +1,7 @@
 //wiki页面： https://yalter.github.io/niri/Configuration:-Introduction
 
+
+
 input {
     keyboard {
         xkb {
@@ -184,8 +186,8 @@ layout {
          //draw-behind-window true
 
         //阴影样式
-        softness 10
-        spread 5
+        softness 20
+        spread 2
         // Offset moves the shadow relative to the window.
         offset x=0 y=5
         // You can also change the shadow color and opacity.
@@ -208,12 +210,15 @@ layout {
 
 //--------------------------自启动设置--------------------------------
 spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
+spawn-at-startup "/home/jialuo/bin/fcitx5-session"
 //把环境变量广播给整个用户
 spawn-at-startup "dbus-update-activation-environment" "--all"
 //spawn-at-startup "qs" "-c" "noctalia-shell"
 spawn-at-startup "noctalia"
 //dolphin文件打开方式生成应用缓存
 spawn-at-startup "bash" "-c" "systemctl --user import-environment XDG_MENU_PREFIX && kbuildsycoca6 --noincremental"
+//hinomo-party自启动改为niri spawn
+spawn-at-startup "bash" "-c" "sleep 5 && mihomo-party"
 
 hotkey-overlay {
      skip-at-startup    //跳过开机快捷键提示
@@ -247,14 +252,14 @@ animations {
 
 //光标设置
 cursor{
-    //xcursor-theme "Bibata-Modern-Classic"
-    xcursor-theme "cat_cursors"
-    xcursor-size 81
+    xcursor-theme "Bibata-Modern-Ice"
+    //xcursor-theme "cat_cursors"
+    xcursor-size 28
     //hide-when-typing
 }
 
 
-include "./noctalia.kdl"
+include "./enviroment.kdl"
 include "./window.kdl"
 include "./bind.kdl"
-include "./enviroment.kdl"
+include optional=true "noctalia.kdl"

@@ -1,0 +1,350 @@
+config_version = 20
+
+[backdrop]
+enabled = true
+tint_intensity = 0.0
+
+[bar]
+order = [ "001" ]
+
+    [bar.001]
+    capsule = true
+    capsule_fill = "on_tertiary"
+    capsule_radius = 39
+    capsule_thickness = 0.9099999833852053
+    center = [ "cat", "privacy", "clock", "workspaces", "audio_visualizer" ]
+    contact_shadow = true
+    end = [ "tray", "notifications", "brightness", "volume", "network", "theme_mode", "battery", "session", "toggle" ]
+    icon_color = "primary"
+    margin_edge = 4
+    margin_ends = 11
+    padding = 1
+    radius = 46
+    radius_top_right = 56
+    scale = 1.1000000089406967
+    start = [ "launcher", "cpu", "recorder", "screenshot", "active_window", "cat_2" ]
+    thickness = 33
+    widget_spacing = 5
+
+[brightness]
+enable_ddcutil = true
+
+[desktop_widgets]
+schema_version = 2
+widget_order = [ "desktop-widget-0000000000000002" ]
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget.desktop-widget-0000000000000002]
+    box_height = 304.0
+    box_width = 304.0
+    cx = 1526.2474365234375
+    cy = 223.94424438476562
+    output = "eDP-1"
+    placement_height = 1067.0
+    placement_width = 1707.0
+    rotation = 0.0
+    type = "fancy_audio_visualizer"
+
+        [desktop_widgets.widget.desktop-widget-0000000000000002.settings]
+        background = false
+
+[dock]
+auto_hide = true
+background_opacity = 0.8599999807775021
+cross_axis_padding = 3
+enabled = true
+icon_size = 29
+main_axis_padding = 9
+margin_edge = 3
+reserve_space = false
+
+[location]
+auto_locate = true
+
+[lockscreen_widgets]
+enabled = true
+schema_version = 2
+widget_order = [ "lockscreen-login-box@eDP-1" ]
+
+    [lockscreen_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [lockscreen_widgets.widget."lockscreen-login-box@eDP-1"]
+    box_height = 196.0
+    box_width = 720.0
+    cx = 853.5
+    cy = 933.0203857421875
+    output = "eDP-1"
+    placement_height = 1067.0
+    placement_width = 1707.0
+    rotation = 0.0
+    type = "login_box"
+
+        [lockscreen_widgets.widget."lockscreen-login-box@eDP-1".settings]
+        background_color = "surface_container"
+        background_opacity = 0.88
+        background_radius = 12.0
+        center_password_text = false
+        input_opacity = 1.0
+        input_radius = 6.0
+        layout = "regular"
+        show_caps_lock = true
+        show_keyboard_layout = true
+        show_login_button = true
+        show_media = true
+        show_session_buttons = true
+        show_unlock_hint = true
+        show_weather = true
+
+[nightlight]
+temperature_day = 6700
+
+[notification]
+history_retention_hours = 24
+
+[plugin_settings."noctalia/translator"]
+target_lang = "zh"
+
+[plugin_settings."oldirtty/color_picker"]
+hyprpicker-format = "rgb"
+
+[plugins]
+enabled = [
+    "noctalia/screen_recorder",
+    "noctalia/kaomoji",
+    "noctalia/translator",
+    "noctalia/bongocat",
+    "weinguyen/shell-command",
+    "dotnetrob/cat",
+    "oldirtty/color_picker"
+]
+
+[shell]
+app_icon_color = "primary"
+avatar_path = "/var/lib/AccountsService/icons/jialuo"
+card_borders = false
+corner_radius_scale = 1.4000000208616257
+external_ip_enabled = true
+niri_overview_type_to_launch_enabled = true
+password_style = "random"
+polkit_agent = true
+screen_time_enabled = true
+
+    [shell.launcher]
+    app_grid = true
+    category_icons_only = true
+    layout = "simple"
+    pinned = [ "linuxqq-wayland-fix", "zen" ]
+    show_app_actions = true
+
+    [shell.panel]
+    open_near_click_control_center = true
+
+    [shell.screenshot]
+    confirm_region = true
+    directory = "/home/jialuo/Pictures/Screenshots"
+    remember_last_region = true
+
+[theme]
+builtin = "Dracula"
+community_palette = "Oxocarbon"
+custom_palette = "wallpaper-mut"
+mode = "light"
+source = "wallpaper"
+
+    [theme.templates]
+    builtin_ids = [ "gtk3", "gtk4", "niri", "qt" ]
+    community_ids = [ "zen-browser" ]
+
+[wallpaper]
+directory = "/home/jialuo/Pictures/Wallpapers"
+
+    [wallpaper.default]
+    path = "/home/jialuo/Pictures/Wallpapers/146445482_p0.png"
+
+    [wallpaper.monitors.eDP-1]
+    path = "/home/jialuo/Pictures/Wallpapers/146445482_p0.png"
+
+    [[wallpaper.favorite]]
+    path = "/home/jialuo/Pictures/Wallpapers/焦茶1.jpg"
+    theme_mode = "auto"
+
+    [[wallpaper.favorite]]
+    palette_source = "wallpaper"
+    path = "/home/jialuo/Pictures/Wallpapers/焦茶3.jpg"
+    theme_mode = "auto"
+    wallpaper_scheme = "m3-fruit-salad"
+
+[widget.active_window]
+capsule = true
+capsule_border = "surface_container"
+color = "hover"
+font_family = "ChillRoundM"
+font_weight = 400
+icon_size = 17
+max_length = 115
+min_length = 0
+scale = 0.8500000000000001
+title_scroll = "on_hover"
+
+[widget.audio_visualizer]
+bands = 18
+centered = false
+enabled = true
+mirrored = false
+width = 77
+
+[widget.battery]
+capsule = true
+capsule_border = "primary"
+color = "primary"
+hide_when_full = true
+show_label = false
+
+[widget.brightness]
+capsule = true
+capsule_border = "outline_variant"
+capsule_fill = "outline_variant"
+capsule_radius = 39
+font_weight = 700
+icon_color = "on_surface"
+show_label = false
+
+[widget.cat]
+capsule = true
+capsule_border = "outline_variant"
+capsule_radius = 39
+color = "primary"
+font_weight = 500
+icon_color = "primary"
+input_devices = [ "/dev/input/by-path/platform-i8042-serio-0-event-kbd", "/dev/input/event6" ]
+scale = 1.5
+type = "noctalia/bongocat:cat"
+
+[widget.cat_2]
+cat_size = 30
+run_threshold = 50
+type = "dotnetrob/cat:cat"
+walk_threshold = 5
+
+[widget.clock]
+anchor = true
+capsule = true
+color = "on_surface"
+font_family = "Comic Sans MS"
+font_weight = 900
+scale = 1.25
+
+[widget.control-center]
+glyph = "navigation-cog"
+
+[widget.cpu]
+capsule = true
+capsule_border = "primary"
+capsule_border_width = 2.0
+capsule_padding = 5
+capsule_radius = 27
+color = "on_surface"
+display = "text"
+font_family = "Arial Rounded MT Bold"
+font_scale = 1.1
+font_weight = 400
+icon_color = "primary"
+label_min_width = 34
+scale = 0.9000000000000001
+show_label = false
+stat = "ram_used"
+
+[widget.launcher]
+capsule = true
+capsule_fill = "primary"
+color = "on_primary"
+glyph = "navigation-search"
+icon_color = "on_primary"
+
+[widget.media]
+album_art_only = true
+hide_when_no_media = true
+
+[widget.network]
+capsule = true
+show_label = false
+
+[widget.network_rx]
+color = "primary"
+network_speed_compact = true
+show_label = false
+
+[widget.notifications]
+capsule = true
+hide_when_no_unread = true
+
+[widget.privacy]
+hide_inactive = true
+
+[widget.recorder]
+capsule = true
+capsule_fill = "on_surface_variant"
+color = "on_primary"
+icon_color = "on_primary"
+type = "noctalia/screen_recorder:recorder"
+
+[widget.screenshot]
+capsule = true
+capsule_fill = "on_surface_variant"
+color = "on_primary"
+icon_color = "on_primary"
+
+    [widget.screenshot.actions]
+    middle = "annotate"
+
+[widget.session]
+capsule = true
+capsule_fill = "error"
+capsule_radius = 27
+custom_image_colorize = true
+font_weight = 900
+icon_color = "on_primary"
+
+[widget.theme_mode]
+capsule = true
+capsule_radius = 27
+font_weight = 900
+icon_color = "on_surface"
+
+[widget.toggle]
+type = "cleboost/hotspot:toggle"
+
+[widget.tray]
+capsule = true
+capsule_border = "primary"
+capsule_border_width = 1.5
+capsule_radius = 39
+drawer = true
+drawer_columns = 4
+drawer_item_size = 20.0
+icon_color = "primary"
+match_adjacent_spacing = true
+pinned = [ "Fcitx" ]
+scale = 0.9000000000000001
+
+[widget.volume]
+capsule = true
+capsule_border = "outline_variant"
+capsule_fill = "outline_variant"
+capsule_radius = 39
+icon_color = "on_surface"
+show_label = false
+
+[widget.workspaces]
+active_pill_size = 2.5500000000000003
+labels_only_when_occupied = true
+occupied_color = "on_surface"
+pill_scale = 0.55
+show_labels = false

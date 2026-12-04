@@ -5,6 +5,10 @@ enable_builtin_templates = true
 builtin_ids = ["btop", "kitty", "yazi", "starship", "cava", "fcitx5"]   # 根据需要添加
 
 # === 用户自定义模板 ===
+[theme.templates.user.niri-kde-colors]
+input_path = "/usr/share/noctalia/assets/templates/kde/kcolorscheme.colors"
+output_path = "~/.config/qt6ct/colors/noctalia.colors"
+
 #[theme.templates.user.fuzzel]
 #input_path = "~/.config/noctalia/templates/fuzzel.conf"
 #output_path = "~/.config/fuzzel/themes/noctalia"
@@ -38,5 +42,5 @@ output_path = "~/.config/btop/themes/noctalia.theme"
 [theme.templates.user.fcitx5]
 input_path = '~/.config/noctalia/templates/fcitx5-theme.conf'
 output_path = '~/.local/share/fcitx5/themes/Matugen/theme.conf'
-post_hook= 'fcitx5 -r & disown '
+post_hook = 'if fcitx5-remote --check; then busctl --user --auto-start=no call org.fcitx.Fcitx5 /controller org.fcitx.Fcitx.Controller1 ReloadAddonConfig s classicui; fi'
 

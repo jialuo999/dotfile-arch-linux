@@ -1,0 +1,10 @@
+#!/bin/sh
+
+case ":${XDG_CURRENT_DESKTOP:-}:" in
+    *:niri:*)
+        export FCITX_CONFIG_HOME="$HOME/.config/fcitx5-niri"
+        exec /usr/bin/fcitx5 -r "$@"
+        ;;
+esac
+
+exec /usr/bin/fcitx5 "$@"

@@ -1,0 +1,11 @@
+[General]
+ocrLanguages=afr
+
+[ImageSave]
+imageSaveLocation=file:///home/jialuo/Pictures/Screenshots
+lastImageSaveLocation=file:///home/jialuo/Pictures/屏幕截图/屏幕截图_20261201_105311.png
+translatedScreenshotsFolder=屏幕截图
+
+[VideoSave]
+lastVideoSaveAsLocation=
+translatedScreencastsFolder=屏幕录像

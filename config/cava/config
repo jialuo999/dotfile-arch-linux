@@ -240,7 +240,6 @@
 ; waveform = 0
 
 [color]
-theme = "noctalia"
 ;theme = "noctalia"
 
 # Colors can be one of seven predefined: black, blue, cyan, green, magenta, red, white, yellow.

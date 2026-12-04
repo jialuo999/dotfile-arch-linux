@@ -162,9 +162,14 @@ yazi() {
 #--------------btop使用两套配色---------------------------------
 btop() {
     local desktop="${XDG_CURRENT_DESKTOP:l}"
+    local -a theme_args
+
+    if [[ "$desktop" == "niri" ]]; then
+        theme_args=(--themes-dir "$HOME/.config/btop/themes")
+    fi
     
     if [ -f "$HOME/.config/btop/btop_${desktop}.conf" ]; then
-        command btop --config "$HOME/.config/btop/btop_${desktop}.conf" "$@"
+        command btop --config "$HOME/.config/btop/btop_${desktop}.conf" "${theme_args[@]}" "$@"
     else
         command btop "$@"
     fi
@@ -180,3 +185,6 @@ export PATH="$HOME/bin:$PATH"
 export PATH="$HOME/.npm-global/bin:$PATH"
 
 export PATH="$PATH:$HOME/fvm/versions/stable/bin"
+
+
+
