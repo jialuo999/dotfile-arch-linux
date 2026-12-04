@@ -96,6 +96,9 @@ APPEARANCE_DOTFILES=(
     .config/gtk-3.0 .config/gtk-4.0 .config/qt5ct .config/qt6ct
     .config/fontconfig .config/xsettingsd .config/environment.d
     .config/mimeapps.list .config/user-dirs.dirs .config/user-dirs.locale
+    .config/Kvantum/kvantum.kvconfig .config/Kvantum/noctalia-palette.toml
+    .config/Kvantum/KvLibadwaita .config/Kvantum/KvLibadwaitaNoctalia
+    .local/share/dbus-1/services/org.freedesktop.FileManager1.service
 )
 
 # 终端 / 编辑器 dotfiles

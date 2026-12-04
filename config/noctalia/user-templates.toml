@@ -9,6 +9,12 @@ builtin_ids = ["btop", "kitty", "yazi", "starship", "cava", "fcitx5"]   # 根据
 input_path = "/usr/share/noctalia/assets/templates/kde/kcolorscheme.colors"
 output_path = "~/.config/qt6ct/colors/noctalia.colors"
 
+[theme.templates.user.kvantum-libadwaita]
+input_path = "$XDG_CONFIG_HOME/noctalia/templates/kvantum-palette.toml"
+output_path = "$XDG_CONFIG_HOME/Kvantum/noctalia-palette.toml"
+post_hook = 'python3 "${XDG_CONFIG_HOME:-$HOME/.config}/noctalia/templates/apply-kvantum.py"'
+hook_async = false
+
 #[theme.templates.user.fuzzel]
 #input_path = "~/.config/noctalia/templates/fuzzel.conf"
 #output_path = "~/.config/fuzzel/themes/noctalia"

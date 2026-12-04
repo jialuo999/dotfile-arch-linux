@@ -8,7 +8,8 @@ environment {
 	QT_IM_MODULES "wayland;fcitx" //中文输入法支持,
     QT_IM_MODULE "fcitx"
 	XMODIFIERS "@im=fcitx"
-	QT_QPA_PLATFORM "wayland;xcb" 
+	QT_QPA_PLATFORM "wayland;xcb"
+    QT_STYLE_OVERRIDE "kvantum"
    // ELECTRON_OZONE_PLATFORM_HINT "auto"// Electron > 28应用支持
     XCURSOR_THEME "Bibata-Modern-Ice"
     ICON_THEME "Tela"

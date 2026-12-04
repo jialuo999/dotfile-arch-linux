@@ -10,6 +10,8 @@ config/yazi/flavors/**/README.md
 
 # Large svg themes
 config/Kvantum/**/*.svg
+!config/Kvantum/KvLibadwaita/*.svg
+!config/Kvantum/KvLibadwaitaNoctalia/*.svg
 
 # Cache / lock files
 .cache/

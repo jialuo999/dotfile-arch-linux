@@ -1,0 +1,9 @@
+mode = "{{ mode }}"
+
+[light]
+accent = "{{ colors.primary.light.hex }}"
+on_accent = "{{ colors.on_primary.light.hex }}"
+
+[dark]
+accent = "{{ colors.primary.dark.hex }}"
+on_accent = "{{ colors.on_primary.dark.hex }}"

@@ -1,0 +1,9 @@
+mode = "light"
+
+[light]
+accent = "#22422d"
+on_accent = "#ffffff"
+
+[dark]
+accent = "#abcfb2"
+on_accent = "#163722"
