@@ -1,6 +1,9 @@
 [ExtractDialog]
 DirHistory[$e]=$HOME/Downloads/brush/,$HOME/Downloads/
 
+[Extraction]
+closeAfterExtraction=true
+
 [General]
 LockSidebar=true
 ShowSidebar=true

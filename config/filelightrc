@@ -5,4 +5,4 @@ scanRemoteMounts=false
 scheme=0
 showFoldersSidebar=true
 showSmallFiles=true
-skipList[$e]=/dev,/proc,/sys,/root
+skipList[$e]=/dev,/proc

@@ -801,7 +801,7 @@ Last Used=<!DOCTYPE params>\n<params version="1">\n <param name="nTransfers">2</
 filterByTagChecked=false
 
 [theme]
-Theme=noctalia
+Theme=Kvantum
 
 [tool_color_sampler]
 ColorSamplerDefaultActivation=<!DOCTYPE params>\n<params>\n <param name="addPalette" type="internal">false</param>\n <param name="blend" type="internal">100</param>\n <param name="normaliseValues" type="internal">false</param>\n <param name="radius" type="internal">1</param>\n <param name="sampleMerged" type="internal">true</param>\n <param name="toForegroundColor" type="internal">true</param>\n <param name="updateColor" type="internal">true</param>\n</params>\n

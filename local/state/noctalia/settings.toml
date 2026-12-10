@@ -166,10 +166,10 @@ source = "wallpaper"
 directory = "/home/jialuo/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/jialuo/Pictures/Wallpapers/146445482_p0.png"
+    path = "/home/jialuo/Pictures/Wallpapers/WIP Light.png"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/jialuo/Pictures/Wallpapers/146445482_p0.png"
+    path = "/home/jialuo/Pictures/Wallpapers/WIP Light.png"
 
     [[wallpaper.favorite]]
     path = "/home/jialuo/Pictures/Wallpapers/焦茶1.jpg"
@@ -303,6 +303,7 @@ icon_color = "on_primary"
 
     [widget.screenshot.actions]
     middle = "annotate"
+    scroll_up = "exec niri msg action screenshot-window"
 
 [widget.session]
 capsule = true
