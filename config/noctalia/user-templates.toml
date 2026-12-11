@@ -50,3 +50,8 @@ input_path = '~/.config/noctalia/templates/fcitx5-theme.conf'
 output_path = '~/.local/share/fcitx5/themes/Matugen/theme.conf'
 post_hook = 'if fcitx5-remote --check; then busctl --user --auto-start=no call org.fcitx.Fcitx5 /controller org.fcitx.Fcitx.Controller1 ReloadAddonConfig s classicui; fi'
 
+[theme.templates.user.pywal-lualine]
+input_path = "~/.config/noctalia/templates/pywal-colors.sh"
+# lualine's pywal theme reads this exact path, not colors.json.
+output_path = "~/.cache/wal/colors.sh"
+

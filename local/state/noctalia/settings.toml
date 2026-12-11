@@ -228,6 +228,7 @@ scale = 1.5
 type = "noctalia/bongocat:cat"
 
 [widget.cat_2]
+capsule_fill = "on_primary_container"
 cat_size = 30
 run_threshold = 50
 type = "dotnetrob/cat:cat"
