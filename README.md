@@ -21,7 +21,7 @@ Back up dotfiles using a Python script.
 
 ### Niri
 
-![Effect 1](pic/effect5.png)
+![Effect 1](pic/effect6.png)
 
 ### KDE
 
