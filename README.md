@@ -2,7 +2,8 @@
 
 [简体中文](README_zh.md) / [English](README.md)
 
-Arch Linux dotfiles backup. Last updated: 2026-12-5.
+Arch Linux dotfiles backup. 
+Updated time: 2026-12-15 UTC+8
 
 > Note: Wallpapers are not included.
 
@@ -34,8 +35,12 @@ Back up dotfiles using a Python script.
 - **Status Bar**: noctalia-shell
 - **Application Launcher**: Built into Noctalia
 - **File Manager**: Dolphin
+- **Qt themein niri**: kvantum KvLibadwaitaNoctalia(modified from KvLibadwaita)
 - **KDE Plasma Theme**: ChromeOS-dark
 - **Font**: ChillRoundM
 - **Icons**: Tela
 - **Cursor**: Bibata-Modern-Ice
 - **Terminal Font**: JetBrainsMonoNLNF-Regular
+
+
+[Full backup list](BACKUP_LIST.md)

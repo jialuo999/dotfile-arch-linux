@@ -1,0 +1,12 @@
+#!/bin/sh
+
+case ":${XDG_CURRENT_DESKTOP:-}:" in
+    *:niri:*)
+        export YAZI_CONFIG_HOME="$HOME/.config/yazi"
+        ;;
+    *:KDE:*|*:kde:*)
+        export YAZI_CONFIG_HOME="$HOME/.config/yazi_kde"
+        ;;
+esac
+
+exec /usr/bin/yazi "$@"

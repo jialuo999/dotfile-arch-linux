@@ -221,8 +221,6 @@ def overlaps(first, second):
 
 
 def target_relative(relative):
-    if relative == Path("Code/kde_niri.md"):
-        return Path("docs", relative.name)
     if relative.parts[0] == ".config":
         return Path("config", *relative.parts[1:])
     if relative.parts[0] == ".local":

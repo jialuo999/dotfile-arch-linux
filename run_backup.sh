@@ -146,6 +146,15 @@ TOOL_DOTFILES=(
 # systemd 只逐个列出确认手写的路径。当前 HOME 中没有确认项。
 SCRIPT_DOTFILES=(
     bin/fetch_anime.sh bin/ff bin/fuzzel-hitokoto.sh bin/fcitx5-session
+    bin/yazi bin/btop
+)
+
+# Cities: Skylines 字体修复：Cities.x64 当前是手写 shell 包装器，不是 ELF。
+# 只取三个脚本；不复制游戏二进制、Workshop、存档或诊断日志。
+GAME_SCRIPT_DOTFILES=(
+    .local/share/Steam/steamapps/common/Cities_Skylines/font-diag.sh
+    .local/share/Steam/steamapps/common/Cities_Skylines/Cities.x64
+    .local/share/Steam/steamapps/common/Cities_Skylines/patch-fonts.py
 )
 
 BACKUP_ARGS=()
@@ -167,7 +176,7 @@ add_group 'Yazi' "${YAZI_DOTFILES[@]}"
 add_group 'Fcitx5 / Rime' "${INPUT_DOTFILES[@]}"
 add_group '工具 / 媒体' "${TOOL_DOTFILES[@]}"
 add_group '个人脚本 / 服务' "${SCRIPT_DOTFILES[@]}"
-add_group '配置说明' Code/kde_niri.md
+add_group '游戏修复脚本' "${GAME_SCRIPT_DOTFILES[@]}"
 
 if ((DRY_RUN)); then BACKUP_ARGS+=(--dry-run); fi
 exec python3 "$SCRIPT_DIR/scripts/backup_dotfiles.py" \

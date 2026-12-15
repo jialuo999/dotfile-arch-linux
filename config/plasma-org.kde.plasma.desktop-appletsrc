@@ -137,6 +137,10 @@ plugin=org.kde.plasma.battery
 immutability=1
 plugin=org.kde.plasma.brightness
 
+[Containments][360][Applets][364][Applets][381]
+immutability=1
+plugin=org.kde.plasma.mediacontroller
+
 [Containments][360][Applets][364][General]
 extraItems=org.kde.plasma.kclock_1x2,org.kde.plasma.bluetooth,org.kde.kscreen,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume
 knownItems=org.kde.plasma.kclock_1x2,org.kde.plasma.bluetooth,org.kde.kscreen,org.kde.plasma.cameraindicator,org.kde.plasma.clipboard,org.kde.plasma.devicenotifier,org.kde.plasma.manage-inputmethod,org.kde.plasma.mediacontroller,org.kde.plasma.notifications,org.kde.plasma.battery,org.kde.plasma.brightness,org.kde.plasma.dwellclicker,org.kde.plasma.keyboardlayout,org.kde.plasma.networkmanagement,org.kde.plasma.volume
@@ -174,5 +178,5 @@ plugin=org.kde.plasma.showdesktop
 AppletOrder=361;362;363;364;375;376;377
 
 [ScreenMapping]
-itemsOnDisabledScreens=0,73450427-82c7-430e-a758-a81167822f88,10,desktop:/steam.desktop,desktop:/org.kde.krita.desktop,desktop:/zen-browser.desktop,desktop:/wechat.desktop,desktop:/qq.desktop,desktop:/WRC 8 FIA World Rally Championship.desktop,desktop:/org.kde.dolphin.desktop,desktop:/Cities Skylines.desktop,desktop:/trash:⁄.desktop,desktop:/systemsettings.desktop
-screenMapping=desktop:/org.kde.dolphin.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/steam.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/systemsettings.desktop,0,73450427-82c7-430e-a758-a81167822f88,file:///home/jialuo/Desktop/新建文本文件.txt,0,73450427-82c7-430e-a758-a81167822f88,desktop:/org.kde.krita.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/zen-browser.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/WRC 8 FIA World Rally Championship.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/Cities Skylines.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/qq.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/trash:⁄.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/wechat.desktop,0,73450427-82c7-430e-a758-a81167822f88
+itemsOnDisabledScreens=0,73450427-82c7-430e-a758-a81167822f88,10,desktop:/qq.desktop,desktop:/org.kde.krita.desktop,desktop:/trash:⁄.desktop,desktop:/systemsettings.desktop,desktop:/zen-browser.desktop,desktop:/wechat.desktop,desktop:/WRC 8 FIA World Rally Championship.desktop,desktop:/org.kde.dolphin.desktop,desktop:/steam.desktop,desktop:/Cities Skylines.desktop
+screenMapping=desktop:/trash:⁄.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/org.kde.krita.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/WRC 8 FIA World Rally Championship.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/steam.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/Cities Skylines.desktop,0,73450427-82c7-430e-a758-a81167822f88,file:///home/jialuo/Desktop/新建文本文件.txt,0,73450427-82c7-430e-a758-a81167822f88,desktop:/wechat.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/org.kde.dolphin.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/zen-browser.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/systemsettings.desktop,0,73450427-82c7-430e-a758-a81167822f88,desktop:/qq.desktop,0,73450427-82c7-430e-a758-a81167822f88

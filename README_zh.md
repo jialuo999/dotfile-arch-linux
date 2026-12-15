@@ -2,7 +2,9 @@
 
 [简体中文](README_zh.md) / [English](README.md)
 
-Arch Linux dotfiles 备份。最近更新：2026-12.5
+Arch Linux dotfiles
+
+更新时间: 2026-12-15 UTC+8
 
 > 注：文件不包含壁纸
 
@@ -33,9 +35,10 @@ Arch Linux dotfiles 备份。最近更新：2026-12.5
 - **Shell**: Zsh + Oh-My-Zsh + Starship
 - **状态栏**: noctalia-shell
 - **应用启动器**：noctalia 内置
-- **文件管理器**: Dolphin 
 - **KDE Plasma 主题**: ChromeOS-dark
 - **字体**: ChillRoundM
 - **图标**: Tela
 - **光标**: Bibata-Modern-Ice
 - **终端字体**: JetBrainsMonoNLNF-Regular
+
+[完整备份列表](BACKUP_LIST.md)

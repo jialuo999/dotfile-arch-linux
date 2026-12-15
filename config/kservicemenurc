@@ -6,6 +6,7 @@ forgetfileitemaction=true
 hidefileitemaction=false
 installFont=true
 kactivitymanagerd_fileitem_linking_plugin=true
+kio-admin=true
 makefileactions=true
 mountisoaction=true
 movetonewfolderitemaction=true

@@ -1,5 +1,8 @@
 config_version = 20
 
+[audio]
+sound_theme = "ocean"
+
 [backdrop]
 enabled = true
 tint_intensity = 0.0
@@ -8,6 +11,7 @@ tint_intensity = 0.0
 order = [ "001" ]
 
     [bar.001]
+    background_opacity = 0.9399999789893627
     capsule = true
     capsule_fill = "on_tertiary"
     capsule_radius = 39
@@ -17,13 +21,12 @@ order = [ "001" ]
     end = [ "tray", "notifications", "brightness", "volume", "network", "theme_mode", "battery", "session", "toggle" ]
     icon_color = "primary"
     margin_edge = 4
-    margin_ends = 11
-    padding = 1
+    margin_ends = 34
+    padding = 2
     radius = 46
     radius_top_right = 56
     scale = 1.1000000089406967
-    start = [ "launcher", "cpu", "recorder", "screenshot", "active_window", "cat_2" ]
-    thickness = 33
+    start = [ "launcher", "cpu", "recorder", "screenshot", "color_picker", "active_window", "cat_2" ]
     widget_spacing = 5
 
 [brightness]
@@ -54,13 +57,33 @@ widget_order = [ "desktop-widget-0000000000000002" ]
 
 [dock]
 auto_hide = true
-background_opacity = 0.8599999807775021
+background_opacity = 0.9999999776482582
+compositor_blur = false
 cross_axis_padding = 3
 enabled = true
+icon_shadow = true
 icon_size = 29
 main_axis_padding = 9
-margin_edge = 3
+margin_edge = 22
 reserve_space = false
+
+[idle]
+behavior_order = [ "lock", "screen-off", "lock-and-suspend" ]
+
+    [idle.behavior.lock]
+    action = "lock"
+    enabled = false
+    timeout = 600.0
+
+    [idle.behavior.lock-and-suspend]
+    action = "lock_and_suspend"
+    enabled = false
+    timeout = 3000.0
+
+    [idle.behavior.screen-off]
+    action = "screen_off"
+    enabled = false
+    timeout = 1200.0
 
 [location]
 auto_locate = true
@@ -112,7 +135,7 @@ history_retention_hours = 24
 target_lang = "zh"
 
 [plugin_settings."oldirtty/color_picker"]
-hyprpicker-format = "rgb"
+main-colorspace = "rgb"
 
 [plugins]
 enabled = [
@@ -157,6 +180,7 @@ community_palette = "Oxocarbon"
 custom_palette = "wallpaper-mut"
 mode = "light"
 source = "wallpaper"
+wallpaper_scheme = "m3-content"
 
     [theme.templates]
     builtin_ids = [ "gtk3", "gtk4", "niri", "qt" ]
@@ -166,10 +190,10 @@ source = "wallpaper"
 directory = "/home/jialuo/Pictures/Wallpapers"
 
     [wallpaper.default]
-    path = "/home/jialuo/Pictures/Wallpapers/WIP Light.png"
+    path = "/home/jialuo/Pictures/Wallpapers/pexels-pixabay-65648.jpg"
 
     [wallpaper.monitors.eDP-1]
-    path = "/home/jialuo/Pictures/Wallpapers/WIP Light.png"
+    path = "/home/jialuo/Pictures/Wallpapers/pexels-pixabay-65648.jpg"
 
     [[wallpaper.favorite]]
     path = "/home/jialuo/Pictures/Wallpapers/焦茶1.jpg"
@@ -228,7 +252,7 @@ scale = 1.5
 type = "noctalia/bongocat:cat"
 
 [widget.cat_2]
-capsule_fill = "on_primary_container"
+capsule_fill = "surface_container"
 cat_size = 30
 run_threshold = 50
 type = "dotnetrob/cat:cat"
@@ -252,14 +276,12 @@ capsule_border_width = 2.0
 capsule_padding = 5
 capsule_radius = 27
 color = "on_surface"
-display = "text"
 font_family = "Arial Rounded MT Bold"
 font_scale = 1.1
 font_weight = 400
 icon_color = "primary"
 label_min_width = 34
 scale = 0.9000000000000001
-show_label = false
 stat = "ram_used"
 
 [widget.launcher]
@@ -319,9 +341,6 @@ capsule = true
 capsule_radius = 27
 font_weight = 900
 icon_color = "on_surface"
-
-[widget.toggle]
-type = "cleboost/hotspot:toggle"
 
 [widget.tray]
 capsule = true

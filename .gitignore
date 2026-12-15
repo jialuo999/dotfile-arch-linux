@@ -1,3 +1,25 @@
+# Repository contents
+/*
+!/.gitignore
+!/README.md
+!/README_zh.md
+!/BACKUP_LIST.md
+!/run_backup.sh
+!/scripts/
+/scripts/*
+!/scripts/backup_dotfiles.py
+!/bin/
+!/config/
+!/home/
+!/local/
+!/pic/
+
+# Local audits, notes, tests and archives
+/docs/
+/memory/
+/.backup/
+/scripts/test_*.py
+
 # Sensitive / cache files
 *.zwc
 __pycache__/

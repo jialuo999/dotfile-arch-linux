@@ -1,0 +1,17 @@
+#!/bin/sh
+
+case ":${XDG_CURRENT_DESKTOP:-}:" in
+    *:niri:*)
+        exec /usr/bin/btop \
+            --config "$HOME/.config/btop/btop_niri.conf" \
+            --themes-dir "$HOME/.config/btop/themes" \
+            "$@"
+        ;;
+    *:KDE:*|*:kde:*)
+        exec /usr/bin/btop \
+            --config "$HOME/.config/btop/btop_kde.conf" \
+            "$@"
+        ;;
+esac
+
+exec /usr/bin/btop "$@"

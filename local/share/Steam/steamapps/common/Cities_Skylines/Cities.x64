@@ -1,0 +1,18 @@
+#!/usr/bin/env bash
+set -u
+
+src=/run/host/fonts
+dir=/tmp/somth
+link=$dir/fonts
+bin="$(cd -- "$(dirname -- "$0")" && pwd)/Cities.x64elf"
+
+[[ -d $src && -x $bin ]] || exit 1
+mkdir -p "$dir" || exit 1
+[[ ! -e $link && ! -L $link ]] || exit 1
+ln -s "$src" "$link" || exit 1
+trap 'rm -f -- "$link"' EXIT
+
+"$bin" "$@"
+rc=$?
+exit "$rc"
+

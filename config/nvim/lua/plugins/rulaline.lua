@@ -1,7 +1,11 @@
 return {
+   
   "nvim-lualine/lualine.nvim",
   dependencies = { "nvim-tree/nvim-web-devicons" },
   config = function()
+    local desktop = (vim.env.XDG_CURRENT_DESKTOP or ""):lower()
+    local is_niri = (":" .. desktop .. ":"):find(":niri:", 1, true) ~= nil
+
     local lualine = require("lualine")
     local palette_path = vim.env.HOME .. "/.cache/wal/colors.sh"
     local required = { "background", "foreground", "color1", "color2", "color3", "color4", "color8" }
@@ -29,8 +33,12 @@ return {
     lualine.setup({
       options = {
         theme = function()
-          return read_palette() and "pywal" or "auto"
+            if is_niri and read_palette() then
+                return "pywal"
+            end
+            return "auto"
         end,
+
         globalstatus = true,--横跨屏幕
         --符号效果
         component_separators = { left = '', right = ''},
@@ -39,6 +47,10 @@ return {
     })
 
     -- Poll the small file so both in-place writes and atomic replacements are picked up.
+    if not is_niri then
+      return  
+    end
+
     local timer = vim.uv.new_timer()
     timer:start(1000, 1000, vim.schedule_wrap(function()
       local next_palette = read_palette()

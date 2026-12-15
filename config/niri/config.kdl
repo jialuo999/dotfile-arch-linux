@@ -207,17 +207,21 @@ layout {
     }
 }
 
-
 //--------------------------自启动设置--------------------------------
+// 1. 把环境变量同时广播给 D-Bus 和 systemd（替代单独的 import-environment）
+spawn-at-startup "bash" "-c" "dbus-update-activation-environment --systemd --all"
+
 spawn-at-startup "wl-paste" "--watch" "cliphist" "store"
 spawn-at-startup "/home/jialuo/bin/fcitx5-session"
-//把环境变量广播给整个用户
-spawn-at-startup "dbus-update-activation-environment" "--all"
-//spawn-at-startup "qs" "-c" "noctalia-shell"
 spawn-at-startup "noctalia"
-//dolphin文件打开方式生成应用缓存
-spawn-at-startup "bash" "-c" "systemctl --user import-environment XDG_MENU_PREFIX && kbuildsycoca6 --noincremental"
-//hinomo-party自启动改为niri spawn
+
+// 2. dolphin文件打开方式生成应用缓存，生成完毕后再拉起 kded6
+spawn-at-startup "bash" "-c" "sleep 1 && kbuildsycoca6 --noincremental && kded6"
+
+// 3. 登录提示音
+spawn-at-startup "bash" "-c" "sleep 2 && canberra-gtk-play -i desktop-login"
+
+// 4. mihomo-party自启动改为niri spawn
 spawn-at-startup "bash" "-c" "sleep 5 && mihomo-party"
 
 hotkey-overlay {

@@ -1,9 +1,25 @@
 mode = "light"
 
 [light]
-accent = "#005fa1"
+accent = "#064578"
 on_accent = "#ffffff"
+window = "#ffffff"
+base = "#ffffff"
+alternate_base = "#f3f3f8"
+button = "#e7e8ed"
+text = "#191c1f"
+muted_text = "#42474f"
+selection = "#d2e4ff"
+selection_text = "#001c37"
 
 [dark]
-accent = "#9fcaff"
-on_accent = "#003259"
+accent = "#a0c9ff"
+on_accent = "#00325a"
+window = "#000000"
+base = "#000000"
+alternate_base = "#191c1f"
+button = "#282a2e"
+text = "#e2e2e7"
+muted_text = "#c2c7d0"
+selection = "#d2e4ff"
+selection_text = "#001c37"

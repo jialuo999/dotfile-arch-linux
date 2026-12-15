@@ -22,7 +22,7 @@ hook_async = false
 [theme.templates.user.kitty]
 input_path = "~/.config/noctalia/templates/kitty.conf"
 output_path = "~/.config/kitty/themes/noctalia.conf"
-post_hook = "kitty @ --to unix:$(ls /tmp/nirikitty-none-* | head -n 1) set-colors -a ~/.config/kitty/themes/noctalia.conf"
+post_hook = "kitty @ --to unix:$(ls \"${XDG_RUNTIME_DIR}\"/nirikitty-* | head -n 1) set-colors -a ~/.config/kitty/themes/noctalia.conf"
 
 [theme.templates.user.cava]
 input_path = "~/.config/noctalia/templates/cava.ini"

@@ -125,8 +125,17 @@ bindkey "$terminfo[kcuu1]" history-substring-search-up
 bindkey "$terminfo[kcud1]" history-substring-search-down
 
 #--------------使用starship提示头-----------------------------
-export STARSHIP_CONFIG="$HOME/.config/starship/starship.toml"
-export STARSHIP_CONFIG="$HOME/.config/starship/${XDG_CURRENT_DESKTOP:l}.toml"
+unset STARSHIP_CONFIG
+
+case ":${XDG_CURRENT_DESKTOP:l}:" in
+    *:niri:*)
+        export STARSHIP_CONFIG="$HOME/.config/starship/niri.toml"
+        ;;
+    *:kde:*)
+        export STARSHIP_CONFIG="$HOME/.config/starship/kde.toml"
+        ;;
+esac
+
 eval "$(starship init zsh)"
 
 #--------------历史记录行压缩-----------------------------------
@@ -150,30 +159,6 @@ function _starship_reset_transient() {
 zle -N zle-line-finish _starship_transient_prompt_func
 precmd_functions+=(_starship_reset_transient)
 
-#---------------yazi使用两套配色---------------------------------
-yazi() {
-     local desktop="${XDG_CURRENT_DESKTOP:l}"   
-    if [[ "$desktop" == "niri" ]]; then
-        YAZI_CONFIG_HOME=~/.config/yazi command yazi "$@"
-    else
-        YAZI_CONFIG_HOME=~/.config/yazi_kde command yazi "$@"
-    fi
-}
-#--------------btop使用两套配色---------------------------------
-btop() {
-    local desktop="${XDG_CURRENT_DESKTOP:l}"
-    local -a theme_args
-
-    if [[ "$desktop" == "niri" ]]; then
-        theme_args=(--themes-dir "$HOME/.config/btop/themes")
-    fi
-    
-    if [ -f "$HOME/.config/btop/btop_${desktop}.conf" ]; then
-        command btop --config "$HOME/.config/btop/btop_${desktop}.conf" "${theme_args[@]}" "$@"
-    else
-        command btop "$@"
-    fi
-}
 
 #---------------napcat and astrbot in docker-----------------------
 alias bot-start="sudo systemctl start docker && cd /home/jialuo/.config/docker_qq_bot && sudo docker compose up -d"

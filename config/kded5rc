@@ -1,2 +1,5 @@
 [Module-device_automounter]
 autoload=false
+
+[Module-gtkconfig]
+autoload=false
