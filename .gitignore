@@ -3,6 +3,7 @@
 !/.gitignore
 !/README.md
 !/README_zh.md
+!/LICENSE
 !/BACKUP_LIST.md
 !/run_backup.sh
 !/scripts/

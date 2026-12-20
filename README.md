@@ -7,6 +7,8 @@ Updated time: 2026-12-15 UTC+8
 
 > Note: Wallpapers are not included.
 
+Unless otherwise noted, this repository is licensed under the [MIT License](LICENSE). Files or directories with their own license remain subject to that license.
+
 ## Backup Script
 
 Back up dotfiles using a Python script.
